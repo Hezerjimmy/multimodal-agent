@@ -1,0 +1,14 @@
+model:
+  visual_dim: 768
+  ais_dim: 256
+  fusion_dim: 1024
+  num_heads: 8
+
+training:
+  batch_size: 8
+  epochs: 100
+  lr: 1e-4
+
+threshold:
+  hallucination_score: 0.65
+  anomaly_score: 0.72

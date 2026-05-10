@@ -1,0 +1,13 @@
+torch
+transformers
+opencv-python
+numpy
+pandas
+scikit-learn
+fastapi
+uvicorn
+faiss-cpu
+ultralytics
+sentencepiece
+pillow
+scipy
